@@ -161,9 +161,9 @@ I am a Data Science & AI student at JSPM University Pune, based in Pune, India, 
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=T-Priyanshu&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=false" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=T-Priyanshu&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=false" />
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=T-Priyanshu&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=false" alt="GitHub Stats for T-Priyanshu" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=T-Priyanshu&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=false" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=T-Priyanshu&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;count_private=false" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=T-Priyanshu&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;count_private=false" alt="GitHub Stats for T-Priyanshu" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=T-Priyanshu&amp;theme=dark&amp;hide_border=true" />
