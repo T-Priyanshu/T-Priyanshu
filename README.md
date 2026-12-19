@@ -1,9 +1,11 @@
 <!-- GitHub Profile README for @T-Priyanshu -->
 
-<h1 align="center">Priyanshu Tiwari</h1>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=220&amp;section=header&amp;text=Priyanshu%20Tiwari&amp;fontSize=48&amp;fontAlignY=35&amp;desc=Data%20Science%20%26%20AI%20%7C%20Open%20Source%20Contributor&amp;descAlignY=58&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Priyanshu Tiwari" width="100%" />
+</div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1000&amp;color=2F80ED&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Data+Science+%26+AI+Student+at+JSPM+University+Pune;Python+%7C+Agentic+AI+%7C+Open+Source;Mesa+%26+SymPy+Contributor" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;pause=800&amp;color=2F80ED&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Data+Science+%26+AI+Student+at+JSPM+University+Pune;Building+PENCIL.ai+with+Google+Gemini;Python+%7C+Agentic+AI+%7C+MCP+%7C+ADK;Mesa+%26+SymPy+Open+Source+Contributor" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -22,6 +24,8 @@
   <a href="https://www.linkedin.com/in/priyanshu-tiwari-pi31428999">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <br /><br />
+  <img src="https://komarev.com/ghpvc/?username=T-Priyanshu&amp;label=Profile%20views&amp;color=2F80ED&amp;style=flat-square" alt="Profile views" />
 </div>
 
 ---
@@ -113,6 +117,8 @@ A Python-based AI assistant built around Google Gemini orchestration.
 ## GitHub Stats
 
 <div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=T-Priyanshu&amp;no-frame=true&amp;no-bg=true&amp;margin-w=4" alt="GitHub Trophies for T-Priyanshu" />
+  <br /><br />
   <table align="center">
     <tr>
       <td>
@@ -125,6 +131,20 @@ A Python-based AI assistant built around Google Gemini orchestration.
   </table>
   <br />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T-Priyanshu&amp;layout=compact&amp;theme=default&amp;hide_border=true" alt="Top Languages for T-Priyanshu" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-Priyanshu&amp;theme=github&amp;hide_border=true&amp;area=true" alt="GitHub Activity Graph for T-Priyanshu" width="95%" />
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/T-Priyanshu/T-Priyanshu/blob/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/T-Priyanshu/T-Priyanshu/blob/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://github.com/T-Priyanshu/T-Priyanshu/blob/output/github-snake.svg" />
+  </picture>
 </div>
 
 ---
@@ -132,3 +152,7 @@ A Python-based AI assistant built around Google Gemini orchestration.
 <p align="center">
   Priyanshu Tiwari &middot; Pune, India &middot; <a href="https://github.com/T-Priyanshu">@T-Priyanshu</a>
 </p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=140&amp;section=footer" alt="" width="100%" />
+</div>
