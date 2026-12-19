@@ -117,8 +117,6 @@ A Python-based AI assistant built around Google Gemini orchestration.
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=T-Priyanshu&amp;no-frame=true&amp;no-bg=true&amp;margin-w=4" alt="GitHub Trophies for T-Priyanshu" />
-  <br /><br />
   <table align="center">
     <tr>
       <td>
@@ -131,8 +129,6 @@ A Python-based AI assistant built around Google Gemini orchestration.
   </table>
   <br />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T-Priyanshu&amp;layout=compact&amp;theme=default&amp;hide_border=true" alt="Top Languages for T-Priyanshu" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-Priyanshu&amp;theme=github&amp;hide_border=true&amp;area=true" alt="GitHub Activity Graph for T-Priyanshu" width="95%" />
 </div>
 
 ---
