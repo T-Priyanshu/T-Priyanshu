@@ -1,7 +1,7 @@
 <!-- GitHub Profile README for @T-Priyanshu -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=220&amp;section=header&amp;text=Priyanshu%20Tiwari&amp;fontSize=48&amp;fontAlignY=35&amp;desc=Data%20Science%20%26%20AI%20%7C%20Open%20Source%20Contributor&amp;descAlignY=58&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Priyanshu Tiwari" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=220&amp;section=header&amp;text=Priyanshu%20Tiwari&amp;fontSize=48&amp;fontAlignY=35&amp;desc=Open%20Source%20Contributor%20from%20Pune%2C%20India&amp;descAlignY=58&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Priyanshu Tiwari" width="100%" />
 </div>
 
 <div align="center">
@@ -34,10 +34,24 @@
 
 <!-- Edit this section as your focus changes. -->
 
-- **Building:** **PENCIL.ai** — a Python-based AI assistant using Google Gemini orchestration.
-- **Contributing to:** **Mesa**, focused on bug fixes, discrete space grid fixes, and Matplotlib drawer standardization (`figsize` / `dpi` handling).
-- **Contributing to:** **SymPy**, through issue reporting and bug hunting.
-- **Learning:** Agentic AI workflows, the Agent Development Kit (ADK), and the Model Context Protocol (MCP).
+<table align="center">
+  <tr>
+    <th align="left">Building</th>
+    <td><b>PENCIL.ai</b> — a Python-based AI assistant using Google Gemini orchestration.</td>
+  </tr>
+  <tr>
+    <th align="left">Contributing</th>
+    <td><b>Mesa</b> — bug fixes, discrete space grid fixes, and Matplotlib drawer standardization (<code>figsize</code> / <code>dpi</code> handling).</td>
+  </tr>
+  <tr>
+    <th align="left">Contributing</th>
+    <td><b>SymPy</b> — issue reporting and bug hunting.</td>
+  </tr>
+  <tr>
+    <th align="left">Learning</th>
+    <td>Agentic AI workflows, the Agent Development Kit (ADK), and the Model Context Protocol (MCP).</td>
+  </tr>
+</table>
 
 ---
 
@@ -45,34 +59,60 @@
 
 I am a Data Science & AI student at JSPM University Pune, based in Pune, India, and an active open-source contributor. My work centers on Python, agentic AI systems, data science, and machine learning — with an emphasis on clean, tested, well-maintained code.
 
----
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Agentic%20AI-6C63FF?style=for-the-badge" alt="Agentic AI" />
+  <img src="https://img.shields.io/badge/Data%20Science-2F80ED?style=for-the-badge" alt="Data Science" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-F778BA?style=for-the-badge" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Open%20Source-238636?style=for-the-badge" alt="Open Source" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=90&amp;section=footer" alt="" width="100%" />
+</div>
 
 ## Open-Source Contributions
 
-### Mesa
-
-Python agent-based modeling framework.
-
-- Bug fixes and discrete space grid fixes
-- Matplotlib drawer standardization, including `figsize` / `dpi` handling
-
-### SymPy
-
-Symbolic mathematics library.
-
-- Issue reporting and bug hunting
+<table align="center">
+  <tr>
+    <th>Project</th>
+    <th>What I Work On</th>
+  </tr>
+  <tr>
+    <td><b>Mesa</b><br />Python agent-based modeling framework</td>
+    <td>Bug fixes and discrete space grid fixes<br />Matplotlib drawer standardization, including <code>figsize</code> / <code>dpi</code> handling</td>
+  </tr>
+  <tr>
+    <td><b>SymPy</b><br />Symbolic mathematics library</td>
+    <td>Issue reporting and bug hunting</td>
+  </tr>
+</table>
 
 ---
 
 ## Featured Project
 
-### PENCIL.ai
-
-A Python-based AI assistant built around Google Gemini orchestration.
+<div align="center">
+  <table align="center">
+    <tr>
+      <td align="center">
+        <b>PENCIL.ai</b><br />
+        A Python-based AI assistant built around Google Gemini orchestration.<br /><br />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
 ## Tech Stack & Tools
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=900&amp;color=7C3AED&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Languages%3A+Python+%7C+SQL+%7C+C%2B%2B;AI+%26+Agents%3A+Gemini+%7C+ADK+%7C+MCP+%7C+Claude;Testing+%26+Tooling%3A+pytest+%7C+ruff+%7C+Git+%7C+GitHub" alt="Tech stack typing animation" />
+</div>
+<br />
 
 <table align="center">
   <tr>
@@ -108,27 +148,34 @@ A Python-based AI assistant built around Google Gemini orchestration.
 
 ## Milestones & Community
 
-- **Microsoft Student Ambassador**
 - **OpenAI Academy** — AI Foundations certificate
 - Active on **Kaggle**, **HackerRank**, and **Unstop**
 
 ---
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=90&amp;section=header" alt="" width="100%" />
+</div>
+
 ## GitHub Stats
 
 <div align="center">
-  <table align="center">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=T-Priyanshu&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=false" alt="GitHub Stats for T-Priyanshu" />
-      </td>
-      <td>
-        <img src="https://streak-stats.demolab.com/?user=T-Priyanshu&amp;theme=default&amp;hide_border=true" alt="GitHub Streak for T-Priyanshu" />
-      </td>
-    </tr>
-  </table>
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T-Priyanshu&amp;layout=compact&amp;theme=default&amp;hide_border=true" alt="Top Languages for T-Priyanshu" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=T-Priyanshu&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=false" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=T-Priyanshu&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=false" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=T-Priyanshu&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=false" alt="GitHub Stats for T-Priyanshu" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=T-Priyanshu&amp;theme=dark&amp;hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=T-Priyanshu&amp;theme=default&amp;hide_border=true" />
+    <img height="175" src="https://streak-stats.demolab.com/?user=T-Priyanshu&amp;theme=default&amp;hide_border=true" alt="GitHub Streak for T-Priyanshu" />
+  </picture>
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=T-Priyanshu&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=T-Priyanshu&amp;layout=compact&amp;theme=default&amp;hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T-Priyanshu&amp;layout=compact&amp;theme=default&amp;hide_border=true" alt="Top Languages for T-Priyanshu" />
+  </picture>
 </div>
 
 ---
